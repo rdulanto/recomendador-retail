@@ -1,0 +1,2869 @@
+{
+ "fuente": {
+  "nombre": "Online Retail II",
+  "origen": "UCI Machine Learning Repository",
+  "licencia": "CC BY 4.0",
+  "periodo": "2009-12-01 a 2011-12-09",
+  "moneda": "GBP"
+ },
+ "kpis": {
+  "lineas_crudas": 1067371,
+  "lineas_limpias": 776577,
+  "clientes": 5852,
+  "productos": 4619,
+  "pedidos": 36594,
+  "ventas": 17068568
+ },
+ "limpieza": [
+  {
+   "regla": "Datos crudos",
+   "filas_quitadas": 0,
+   "filas_restantes": 1067371
+  },
+  {
+   "regla": "Sin código de cliente",
+   "filas_quitadas": 243007,
+   "filas_restantes": 824364
+  },
+  {
+   "regla": "Facturas anuladas (empiezan con C)",
+   "filas_quitadas": 18744,
+   "filas_restantes": 805620
+  },
+  {
+   "regla": "Cantidad o precio no positivos",
+   "filas_quitadas": 71,
+   "filas_restantes": 805549
+  },
+  {
+   "regla": "Códigos que no son productos (envío, comisiones, ajustes)",
+   "filas_quitadas": 2917,
+   "filas_restantes": 802632
+  },
+  {
+   "regla": "Filas duplicadas exactas",
+   "filas_quitadas": 26055,
+   "filas_restantes": 776577
+  }
+ ],
+ "mensual": [
+  {
+   "mes": "2009-12",
+   "ventas": 677916,
+   "pedidos": 1497,
+   "clientes": 951
+  },
+  {
+   "mes": "2010-01",
+   "ventas": 533713,
+   "pedidos": 959,
+   "clientes": 701
+  },
+  {
+   "mes": "2010-02",
+   "ventas": 497938,
+   "pedidos": 1093,
+   "clientes": 771
+  },
+  {
+   "mes": "2010-03",
+   "ventas": 665974,
+   "pedidos": 1509,
+   "clientes": 1051
+  },
+  {
+   "mes": "2010-04",
+   "ventas": 585127,
+   "pedidos": 1315,
+   "clientes": 939
+  },
+  {
+   "mes": "2010-05",
+   "ventas": 592734,
+   "pedidos": 1365,
+   "clientes": 965
+  },
+  {
+   "mes": "2010-06",
+   "ventas": 628809,
+   "pedidos": 1479,
+   "clientes": 1034
+  },
+  {
+   "mes": "2010-07",
+   "ventas": 581488,
+   "pedidos": 1362,
+   "clientes": 924
+  },
+  {
+   "mes": "2010-08",
+   "ventas": 594561,
+   "pedidos": 1276,
+   "clientes": 910
+  },
+  {
+   "mes": "2010-09",
+   "ventas": 805545,
+   "pedidos": 1659,
+   "clientes": 1136
+  },
+  {
+   "mes": "2010-10",
+   "ventas": 1011557,
+   "pedidos": 2108,
+   "clientes": 1492
+  },
+  {
+   "mes": "2010-11",
+   "ventas": 1155978,
+   "pedidos": 2570,
+   "clientes": 1606
+  },
+  {
+   "mes": "2010-12",
+   "ventas": 565200,
+   "pedidos": 1394,
+   "clientes": 884
+  },
+  {
+   "mes": "2011-01",
+   "ventas": 562683,
+   "pedidos": 983,
+   "clientes": 739
+  },
+  {
+   "mes": "2011-02",
+   "ventas": 442294,
+   "pedidos": 992,
+   "clientes": 757
+  },
+  {
+   "mes": "2011-03",
+   "ventas": 583144,
+   "pedidos": 1312,
+   "clientes": 973
+  },
+  {
+   "mes": "2011-04",
+   "ventas": 454441,
+   "pedidos": 1139,
+   "clientes": 853
+  },
+  {
+   "mes": "2011-05",
+   "ventas": 659242,
+   "pedidos": 1544,
+   "clientes": 1054
+  },
+  {
+   "mes": "2011-06",
+   "ventas": 653265,
+   "pedidos": 1390,
+   "clientes": 990
+  },
+  {
+   "mes": "2011-07",
+   "ventas": 591604,
+   "pedidos": 1321,
+   "clientes": 946
+  },
+  {
+   "mes": "2011-08",
+   "ventas": 635514,
+   "pedidos": 1267,
+   "clientes": 933
+  },
+  {
+   "mes": "2011-09",
+   "ventas": 938753,
+   "pedidos": 1739,
+   "clientes": 1259
+  },
+  {
+   "mes": "2011-10",
+   "ventas": 1002327,
+   "pedidos": 1903,
+   "clientes": 1361
+  },
+  {
+   "mes": "2011-11",
+   "ventas": 1136534,
+   "pedidos": 2642,
+   "clientes": 1660
+  }
+ ],
+ "top_productos": [
+  {
+   "producto": "White hanging heart t-light holder",
+   "clientes": 1490,
+   "ventas": 247203
+  },
+  {
+   "producto": "Regency cakestand 3 tier",
+   "clientes": 1314,
+   "ventas": 277656
+  },
+  {
+   "producto": "Baking set 9 piece retrospot",
+   "clientes": 1137,
+   "ventas": 43071
+  },
+  {
+   "producto": "Pack of 72 retrospot cake cases",
+   "clientes": 1115,
+   "ventas": 43390
+  },
+  {
+   "producto": "Assorted colour bird ornament",
+   "clientes": 1010,
+   "ventas": 124352
+  },
+  {
+   "producto": "Jumbo bag red retrospot",
+   "clientes": 978,
+   "ventas": 167921
+  },
+  {
+   "producto": "Retrospot tea set ceramic 11 pc",
+   "clientes": 941,
+   "ventas": 47531
+  },
+  {
+   "producto": "Paper chain kit 50's christmas",
+   "clientes": 896,
+   "ventas": 76598
+  },
+  {
+   "producto": "Party bunting",
+   "clientes": 894,
+   "ventas": 103283
+  },
+  {
+   "producto": "Heart of wicker small",
+   "clientes": 886,
+   "ventas": 43317
+  }
+ ],
+ "paises": {
+  "uk_pct": 83.7,
+  "n": 41
+ },
+ "histograma": [
+  {
+   "desde": 1.0,
+   "hasta": 1.78,
+   "pedidos": 25
+  },
+  {
+   "desde": 1.78,
+   "hasta": 3.16,
+   "pedidos": 63
+  },
+  {
+   "desde": 3.16,
+   "hasta": 5.62,
+   "pedidos": 105
+  },
+  {
+   "desde": 5.62,
+   "hasta": 10.0,
+   "pedidos": 242
+  },
+  {
+   "desde": 10.0,
+   "hasta": 17.78,
+   "pedidos": 527
+  },
+  {
+   "desde": 17.78,
+   "hasta": 31.62,
+   "pedidos": 579
+  },
+  {
+   "desde": 31.62,
+   "hasta": 56.23,
+   "pedidos": 949
+  },
+  {
+   "desde": 56.23,
+   "hasta": 100.0,
+   "pedidos": 1839
+  },
+  {
+   "desde": 100.0,
+   "hasta": 177.83,
+   "pedidos": 6220
+  },
+  {
+   "desde": 177.83,
+   "hasta": 316.23,
+   "pedidos": 9559
+  },
+  {
+   "desde": 316.23,
+   "hasta": 562.34,
+   "pedidos": 9441
+  },
+  {
+   "desde": 562.34,
+   "hasta": 1000.0,
+   "pedidos": 4443
+  },
+  {
+   "desde": 1000.0,
+   "hasta": 1778.28,
+   "pedidos": 1588
+  },
+  {
+   "desde": 1778.28,
+   "hasta": 3162.28,
+   "pedidos": 567
+  },
+  {
+   "desde": 3162.28,
+   "hasta": 5623.41,
+   "pedidos": 264
+  },
+  {
+   "desde": 5623.41,
+   "hasta": 10000.0,
+   "pedidos": 94
+  },
+  {
+   "desde": 10000.0,
+   "hasta": 17782.79,
+   "pedidos": 51
+  },
+  {
+   "desde": 17782.79,
+   "hasta": 31622.78,
+   "pedidos": 15
+  },
+  {
+   "desde": 31622.78,
+   "hasta": 56234.13,
+   "pedidos": 4
+  },
+  {
+   "desde": 56234.13,
+   "hasta": 100000.0,
+   "pedidos": 1
+  }
+ ],
+ "iqr": {
+  "q1": 158.63,
+  "mediana": 302.55,
+  "q3": 473.88,
+  "iqr": 315.25,
+  "limite_superior": 946.75,
+  "pedidos": 36594,
+  "atipicos": 2861,
+  "pct_atipicos": 7.8,
+  "pct_ventas_atipicos": 39.5,
+  "unidades_mediana_normal": 140.0,
+  "unidades_mediana_atipico": 794.0
+ },
+ "anova": {
+  "variable": "log10(valor del pedido)",
+  "f": 188.55,
+  "p": 2.918764128825779e-160,
+  "levene_p": 6.165381976121814e-24,
+  "welch_f": 149.05,
+  "welch_p": 4.8519246680767873e-107,
+  "kruskal_h": 740.5,
+  "kruskal_p": 5.927909035610501e-159,
+  "eta2": 0.0202,
+  "grupos": [
+   {
+    "mercado": "EIRE",
+    "pedidos": 528,
+    "mediana": 705.31,
+    "media": 1111.03
+   },
+   {
+    "mercado": "Otros",
+    "pedidos": 1362,
+    "mediana": 423.3,
+    "media": 1101.68
+   },
+   {
+    "mercado": "France",
+    "pedidos": 590,
+    "mediana": 362.72,
+    "media": 524.41
+   },
+   {
+    "mercado": "Germany",
+    "pedidos": 753,
+    "mediana": 360.3,
+    "media": 509.02
+   },
+   {
+    "mercado": "United Kingdom",
+    "pedidos": 33361,
+    "mediana": 299.45,
+    "media": 428.31
+   }
+  ],
+  "tukey": [
+   {
+    "a": "EIRE",
+    "b": "France",
+    "dif_log": -0.221,
+    "razon": 0.6,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "EIRE",
+    "b": "Germany",
+    "dif_log": -0.238,
+    "razon": 0.58,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "EIRE",
+    "b": "Otros",
+    "dif_log": -0.096,
+    "razon": 0.8,
+    "p_ajustado": 0.0005,
+    "significativo": true
+   },
+   {
+    "a": "EIRE",
+    "b": "United Kingdom",
+    "dif_log": -0.35,
+    "razon": 0.45,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "France",
+    "b": "Germany",
+    "dif_log": -0.017,
+    "razon": 0.96,
+    "p_ajustado": 0.9584,
+    "significativo": false
+   },
+   {
+    "a": "France",
+    "b": "Otros",
+    "dif_log": 0.125,
+    "razon": 1.33,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "France",
+    "b": "United Kingdom",
+    "dif_log": -0.129,
+    "razon": 0.74,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "Germany",
+    "b": "Otros",
+    "dif_log": 0.142,
+    "razon": 1.39,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "Germany",
+    "b": "United Kingdom",
+    "dif_log": -0.112,
+    "razon": 0.77,
+    "p_ajustado": 0.0,
+    "significativo": true
+   },
+   {
+    "a": "Otros",
+    "b": "United Kingdom",
+    "dif_log": -0.254,
+    "razon": 0.56,
+    "p_ajustado": 0.0,
+    "significativo": true
+   }
+  ]
+ },
+ "modelos": {
+  "corte": {
+   "entrenamiento_hasta": "2011-08-31",
+   "prueba": "2011-09-01 a 2011-12-09",
+   "validacion": "2011-06-01 a 2011-08-31",
+   "k": 10,
+   "clientes_entrenamiento": 5224,
+   "productos": 4403
+  },
+  "prueba": [
+   {
+    "modelo": "Popularidad reciente",
+    "precision@10": 0.0501,
+    "recall@10": 0.0226,
+    "ndcg@10": 0.0525,
+    "hit@10": 0.3047,
+    "cobertura": 0.0164,
+    "clientes_evaluados": 2238
+   },
+   {
+    "modelo": "Filtrado colaborativo ítem-ítem",
+    "precision@10": 0.0726,
+    "recall@10": 0.0406,
+    "ndcg@10": 0.0841,
+    "hit@10": 0.4102,
+    "cobertura": 0.3593,
+    "clientes_evaluados": 2238
+   },
+   {
+    "modelo": "Factorización de matrices (ALS)",
+    "precision@10": 0.0764,
+    "recall@10": 0.0429,
+    "ndcg@10": 0.0888,
+    "hit@10": 0.4473,
+    "cobertura": 0.199,
+    "clientes_evaluados": 2238
+   }
+  ],
+  "mejor": {
+   "knn": {
+    "vecinos": 100,
+    "precision@10": 0.0724,
+    "recall@10": 0.0624,
+    "ndcg@10": 0.0906,
+    "hit@10": 0.4145,
+    "cobertura": 0.2846,
+    "clientes_evaluados": 1503
+   },
+   "als": {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "precision@10": 0.0705,
+    "recall@10": 0.0617,
+    "ndcg@10": 0.0869,
+    "hit@10": 0.4358,
+    "cobertura": 0.1809,
+    "clientes_evaluados": 1503
+   }
+  },
+  "knn": [
+   {
+    "vecinos": 10,
+    "precision@10": 0.0693,
+    "recall@10": 0.0623,
+    "ndcg@10": 0.088,
+    "hit@10": 0.4145,
+    "cobertura": 0.3646,
+    "clientes_evaluados": 1503
+   },
+   {
+    "vecinos": 25,
+    "precision@10": 0.07,
+    "recall@10": 0.0611,
+    "ndcg@10": 0.0879,
+    "hit@10": 0.4092,
+    "cobertura": 0.3284,
+    "clientes_evaluados": 1503
+   },
+   {
+    "vecinos": 50,
+    "precision@10": 0.0712,
+    "recall@10": 0.0613,
+    "ndcg@10": 0.0905,
+    "hit@10": 0.3932,
+    "cobertura": 0.3066,
+    "clientes_evaluados": 1503
+   },
+   {
+    "vecinos": 100,
+    "precision@10": 0.0724,
+    "recall@10": 0.0624,
+    "ndcg@10": 0.0906,
+    "hit@10": 0.4145,
+    "cobertura": 0.2846,
+    "clientes_evaluados": 1503
+   },
+   {
+    "vecinos": 200,
+    "precision@10": 0.0696,
+    "recall@10": 0.0599,
+    "ndcg@10": 0.0904,
+    "hit@10": 0.4098,
+    "cobertura": 0.2533,
+    "clientes_evaluados": 1503
+   },
+   {
+    "vecinos": 400,
+    "precision@10": 0.0672,
+    "recall@10": 0.0547,
+    "ndcg@10": 0.0865,
+    "hit@10": 0.3919,
+    "cobertura": 0.2164,
+    "clientes_evaluados": 1503
+   }
+  ],
+  "als": [
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0757
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0757
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0798
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0803
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0748
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0763
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0675
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.01,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0668
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.076
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0761
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0799
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0806
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0751
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.076
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0682
+   },
+   {
+    "factores": 32,
+    "regularizacion": 0.1,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0664
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0773
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0767
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0799
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0807
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0771
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0754
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.067
+   },
+   {
+    "factores": 32,
+    "regularizacion": 1.0,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0676
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0811
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.082
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0863
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0858
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0811
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0818
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0681
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.01,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0694
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0815
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0824
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0866
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0863
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.081
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0807
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0677
+   },
+   {
+    "factores": 64,
+    "regularizacion": 0.1,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.069
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0825
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0831
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0869
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0859
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0809
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0819
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0682
+   },
+   {
+    "factores": 64,
+    "regularizacion": 1.0,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0697
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0824
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0833
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0848
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0848
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0825
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0825
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0709
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.01,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0711
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.083
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0811
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0846
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0843
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0825
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0817
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0704
+   },
+   {
+    "factores": 128,
+    "regularizacion": 0.1,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0712
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 0.3,
+    "iteraciones": 15,
+    "ndcg@10": 0.0842
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 0.3,
+    "iteraciones": 30,
+    "ndcg@10": 0.0833
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.085
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 1.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0843
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 3.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0825
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 3.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0814
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 10.0,
+    "iteraciones": 15,
+    "ndcg@10": 0.0726
+   },
+   {
+    "factores": 128,
+    "regularizacion": 1.0,
+    "alpha": 10.0,
+    "iteraciones": 30,
+    "ndcg@10": 0.0737
+   }
+  ]
+ },
+ "clientes": [
+  {
+   "id": 12379,
+   "pais": "Belgium",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Lunch bag red retrospot",
+     "veces": 3
+    },
+    {
+     "producto": "Round snack boxes set of4 woodland",
+     "veces": 3
+    },
+    {
+     "producto": "Green polkadot bowl",
+     "veces": 2
+    },
+    {
+     "producto": "Red retrospot bowl",
+     "veces": 2
+    },
+    {
+     "producto": "Lunch bag woodland",
+     "veces": 2
+    },
+    {
+     "producto": "Lunch bag cars blue",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Lunch bag black skull",
+     "porque": "Lunch bag pink polkadot"
+    },
+    {
+     "producto": "Lunch bag vintage doily",
+     "porque": "Lunch bag apple design"
+    },
+    {
+     "producto": "Strawberry lunch box with cutlery",
+     "porque": "Lunch box with cutlery retrospot"
+    },
+    {
+     "producto": "Plasters in tin vintage paisley",
+     "porque": "Plasters in tin woodland animals"
+    },
+    {
+     "producto": "Alarm clock bakelike ivory",
+     "porque": "Alarm clock bakelike red"
+    },
+    {
+     "producto": "Red retrospot picnic bag",
+     "porque": "Lunch bag red retrospot"
+    },
+    {
+     "producto": "Alarm clock bakelike chocolate",
+     "porque": "Alarm clock bakelike green"
+    },
+    {
+     "producto": "Lunch bag dolly girl design",
+     "porque": "Lunch bag spaceboy design"
+    },
+    {
+     "producto": "Lunch bag alphabet design",
+     "porque": "Lunch bag apple design"
+    },
+    {
+     "producto": "Plasters in tin skulls",
+     "porque": "Plasters in tin woodland animals"
+    }
+   ]
+  },
+  {
+   "id": 12413,
+   "pais": "France",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Jumbo bag red retrospot",
+     "veces": 3
+    },
+    {
+     "producto": "Red retrospot charlotte bag",
+     "veces": 2
+    },
+    {
+     "producto": "Red retrospot picnic bag",
+     "veces": 2
+    },
+    {
+     "producto": "Baking set 9 piece retrospot",
+     "veces": 2
+    },
+    {
+     "producto": "Round snack boxes set of4 woodland",
+     "veces": 2
+    },
+    {
+     "producto": "Charlotte bag pink polkadot",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Woodland charlotte bag",
+     "porque": "Red retrospot charlotte bag"
+    },
+    {
+     "producto": "Red retrospot umbrella",
+     "porque": "Black/blue polkadot umbrella"
+    },
+    {
+     "producto": "Pack of 72 retrospot cake cases",
+     "porque": "Set/20 red retrospot paper napkins"
+    },
+    {
+     "producto": "Retrospot party bag + sticker set",
+     "porque": "Set/6 red spotty paper cups"
+    },
+    {
+     "producto": "Retrospot childrens apron",
+     "porque": "Red retrospot charlotte bag"
+    },
+    {
+     "producto": "Childs breakfast set dolly girl",
+     "porque": "Childs breakfast set spaceboy"
+    },
+    {
+     "producto": "Strawberry charlotte bag",
+     "porque": "Red retrospot charlotte bag"
+    },
+    {
+     "producto": "Charlotte bag suki design",
+     "porque": "Charlotte bag pink polkadot"
+    },
+    {
+     "producto": "Jumbo bag pink polkadot",
+     "porque": "Jumbo bag red retrospot"
+    },
+    {
+     "producto": "Red spotty round cake tins",
+     "porque": "Red retrospot cake stand"
+    }
+   ]
+  },
+  {
+   "id": 12421,
+   "pais": "Spain",
+   "pedidos": 6,
+   "compra_mas": [
+    {
+     "producto": "Strawberry ceramic trinket box",
+     "veces": 4
+    },
+    {
+     "producto": "Gin & tonic diet greeting card",
+     "veces": 4
+    },
+    {
+     "producto": "Fairy cake birthday candle set",
+     "veces": 3
+    },
+    {
+     "producto": "Tea time kitchen apron",
+     "veces": 3
+    },
+    {
+     "producto": "Booze & women greeting card",
+     "veces": 2
+    },
+    {
+     "producto": "Banquet birthday card",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Sweetheart ceramic trinket box",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Ceramic heart fairy cake money bank",
+     "porque": "Ceramic strawberry cake money bank"
+    },
+    {
+     "producto": "Ceramic cherry cake money bank",
+     "porque": "Ceramic strawberry cake money bank"
+    },
+    {
+     "producto": "Pink doughnut trinket pot",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Strawberry fairy cake teapot",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Ceramic strawberry design mug",
+     "porque": "Mini cake stand hanging strawbery"
+    },
+    {
+     "producto": "Ceramic cake design spotted mug",
+     "porque": "Mini cake stand with hanging cakes"
+    },
+    {
+     "producto": "Ceramic cake stand + hanging cakes",
+     "porque": "Mini cake stand with hanging cakes"
+    },
+    {
+     "producto": "Large cake stand hanging strawbery",
+     "porque": "Mini cake stand hanging strawbery"
+    },
+    {
+     "producto": "Ceramic cake design spotted plate",
+     "porque": "Mini cake stand with hanging cakes"
+    }
+   ]
+  },
+  {
+   "id": 12468,
+   "pais": "Germany",
+   "pedidos": 5,
+   "compra_mas": [
+    {
+     "producto": "Round snack boxes set of 4 fruits",
+     "veces": 4
+    },
+    {
+     "producto": "Round snack boxes set of4 woodland",
+     "veces": 3
+    },
+    {
+     "producto": "Woodland party bag + sticker set",
+     "veces": 3
+    },
+    {
+     "producto": "Red retrospot childrens umbrella",
+     "veces": 2
+    },
+    {
+     "producto": "Woodland charlotte bag",
+     "veces": 2
+    },
+    {
+     "producto": "Colourful standing gnome",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Red retrospot mini cases",
+     "porque": "Red retrospot charlotte bag"
+    },
+    {
+     "producto": "Red toadstool led night light",
+     "porque": "Round snack boxes set of4 woodland"
+    },
+    {
+     "producto": "Plasters in tin skulls",
+     "porque": "Plasters in tin woodland animals"
+    },
+    {
+     "producto": "Spaceboy lunch box",
+     "porque": "Plasters in tin spaceboy"
+    },
+    {
+     "producto": "Strawberry charlotte bag",
+     "porque": "Red retrospot charlotte bag"
+    },
+    {
+     "producto": "Strawberry lunch box with cutlery",
+     "porque": "Lunch box with cutlery retrospot"
+    },
+    {
+     "producto": "Pack of 72 retrospot cake cases",
+     "porque": "Set of 72 retrospot paper doilies"
+    },
+    {
+     "producto": "Lunch bag woodland",
+     "porque": "Lunch bag spaceboy design"
+    },
+    {
+     "producto": "Jumbo bag woodland animals",
+     "porque": "Woodland charlotte bag"
+    },
+    {
+     "producto": "Circus parade lunch box",
+     "porque": "Round snack boxes set of4 woodland"
+    }
+   ]
+  },
+  {
+   "id": 12693,
+   "pais": "Germany",
+   "pedidos": 7,
+   "compra_mas": [
+    {
+     "producto": "Red kitchen scales",
+     "veces": 4
+    },
+    {
+     "producto": "Mint kitchen scales",
+     "veces": 3
+    },
+    {
+     "producto": "Woodland design cotton tote bag",
+     "veces": 2
+    },
+    {
+     "producto": "Milk pan pink retrospot",
+     "veces": 2
+    },
+    {
+     "producto": "Enamel pink tea container",
+     "veces": 2
+    },
+    {
+     "producto": "Enamel pink coffee container",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Red spotty cup",
+     "porque": "Blue spotty cup"
+    },
+    {
+     "producto": "Red retrospot bowl",
+     "porque": "Blue polkadot bowl"
+    },
+    {
+     "producto": "Red retrospot plate",
+     "porque": "Blue polkadot plate"
+    },
+    {
+     "producto": "Set of 3 cake tins pantry design",
+     "porque": "Jam making set with jars"
+    },
+    {
+     "producto": "Retrospot tea set ceramic 11 pc",
+     "porque": "Baking set 9 piece retrospot"
+    },
+    {
+     "producto": "Green polkadot bowl",
+     "porque": "Blue polkadot bowl"
+    },
+    {
+     "producto": "Set of 6 spice tins pantry design",
+     "porque": "Jam making set with jars"
+    },
+    {
+     "producto": "Green spotty plate",
+     "porque": "Pink spotty plate"
+    },
+    {
+     "producto": "Green spotty cup",
+     "porque": "Blue spotty cup"
+    },
+    {
+     "producto": "Round snack boxes set of4 woodland",
+     "porque": "Dolly girl lunch box"
+    }
+   ]
+  },
+  {
+   "id": 13098,
+   "pais": "United Kingdom",
+   "pedidos": 28,
+   "compra_mas": [
+    {
+     "producto": "Lunch bag vintage doily",
+     "veces": 16
+    },
+    {
+     "producto": "Wrap doiley design",
+     "veces": 15
+    },
+    {
+     "producto": "Lunch bag red retrospot",
+     "veces": 12
+    },
+    {
+     "producto": "Red retrospot wrap",
+     "veces": 11
+    },
+    {
+     "producto": "Lunch bag vintage leaf design",
+     "veces": 11
+    },
+    {
+     "producto": "Lunch bag black skull",
+     "veces": 10
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Green regency teacup and saucer",
+     "porque": "Roses regency teacup and saucer"
+    },
+    {
+     "producto": "Pink regency teacup and saucer",
+     "porque": "Roses regency teacup and saucer"
+    },
+    {
+     "producto": "Lunch bag dolly girl design",
+     "porque": "Lunch bag spaceboy design"
+    },
+    {
+     "producto": "Doormat spotty home sweet home",
+     "porque": "Doormat red retrospot"
+    },
+    {
+     "producto": "Doormat new england",
+     "porque": "Doormat english rose"
+    },
+    {
+     "producto": "Elephant, birthday card,",
+     "porque": "Vintage kid dolly card"
+    },
+    {
+     "producto": "Blue polkadot wrap",
+     "porque": "Red retrospot wrap"
+    },
+    {
+     "producto": "Pink polkadot wrap",
+     "porque": "Red retrospot wrap"
+    },
+    {
+     "producto": "Cowboys and indians birthday card",
+     "porque": "Vintage kid dolly card"
+    },
+    {
+     "producto": "Jam making set printed",
+     "porque": "Jam making set with jars"
+    }
+   ]
+  },
+  {
+   "id": 13168,
+   "pais": "United Kingdom",
+   "pedidos": 5,
+   "compra_mas": [
+    {
+     "producto": "White hanging heart t-light holder",
+     "veces": 4
+    },
+    {
+     "producto": "Hand over the chocolate sign",
+     "veces": 4
+    },
+    {
+     "producto": "Cook with wine metal sign",
+     "veces": 3
+    },
+    {
+     "producto": "You're confusing me metal sign",
+     "veces": 3
+    },
+    {
+     "producto": "Heart of wicker small",
+     "veces": 3
+    },
+    {
+     "producto": "Rose scent candle jewelled drawer",
+     "veces": 3
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "I'm on holiday metal sign",
+     "porque": "Metal sign take it or leave it"
+    },
+    {
+     "producto": "Wood black board ant white finish",
+     "porque": "Wooden frame antique white"
+    },
+    {
+     "producto": "Beware of the cat metal sign",
+     "porque": "No singing metal sign"
+    },
+    {
+     "producto": "Chocolate this way metal sign",
+     "porque": "Hand over the chocolate sign"
+    },
+    {
+     "producto": "Victorian glass hanging t-light",
+     "porque": "Colour glass t-light holder hanging"
+    },
+    {
+     "producto": "Chocolate hot water bottle",
+     "porque": "Retrospot heart hot water bottle"
+    },
+    {
+     "producto": "Cream heart card holder",
+     "porque": "White hanging heart t-light holder"
+    },
+    {
+     "producto": "Man flu metal sign",
+     "porque": "Hand over the chocolate sign"
+    },
+    {
+     "producto": "Doormat new england",
+     "porque": "Doormat hearts"
+    },
+    {
+     "producto": "Pack of 72 retrospot cake cases",
+     "porque": "60 teatime fairy cake cases"
+    }
+   ]
+  },
+  {
+   "id": 13717,
+   "pais": "United Kingdom",
+   "pedidos": 8,
+   "compra_mas": [
+    {
+     "producto": "Regency cakestand 3 tier",
+     "veces": 4
+    },
+    {
+     "producto": "Egg cup natural chicken",
+     "veces": 3
+    },
+    {
+     "producto": "English rose garden secateurs",
+     "veces": 3
+    },
+    {
+     "producto": "Mini painted garden decoration",
+     "veces": 3
+    },
+    {
+     "producto": "Strawberry ceramic trinket box",
+     "veces": 2
+    },
+    {
+     "producto": "Love heart trinket pot",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Baking set 9 piece retrospot",
+     "porque": "Retrospot tea set ceramic 11 pc"
+    },
+    {
+     "producto": "Painted metal pears assorted",
+     "porque": "Assorted colour bird ornament"
+    },
+    {
+     "producto": "Ceramic strawberry cake money bank",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Pink doughnut trinket pot",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Strawberry fairy cake teapot",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Ceramic heart fairy cake money bank",
+     "porque": "Sweetheart ceramic trinket box"
+    },
+    {
+     "producto": "Ceramic cherry cake money bank",
+     "porque": "Sweetheart ceramic trinket box"
+    },
+    {
+     "producto": "Mini cake stand hanging strawbery",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Fairy cake flannel assorted colour",
+     "porque": "Cream slice flannel pink spot"
+    },
+    {
+     "producto": "Scottie dog hot water bottle",
+     "porque": "Hot water bottle i am so poorly"
+    }
+   ]
+  },
+  {
+   "id": 14016,
+   "pais": "EIRE",
+   "pedidos": 11,
+   "compra_mas": [
+    {
+     "producto": "White spot red ceramic drawer knob",
+     "veces": 4
+    },
+    {
+     "producto": "Regency cakestand 3 tier",
+     "veces": 4
+    },
+    {
+     "producto": "Feather pen,hot pink",
+     "veces": 4
+    },
+    {
+     "producto": "Asstd design racing car pen",
+     "veces": 3
+    },
+    {
+     "producto": "Edwardian parasol black",
+     "veces": 3
+    },
+    {
+     "producto": "Edwardian parasol red",
+     "veces": 3
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Retrospot tea set ceramic 11 pc",
+     "porque": "Baking set 9 piece retrospot"
+    },
+    {
+     "producto": "Feltcraft cushion rabbit",
+     "porque": "Feltcraft butterfly hearts"
+    },
+    {
+     "producto": "Feltcraft cushion owl",
+     "porque": "Feltcraft doll molly"
+    },
+    {
+     "producto": "Feltcraft cushion butterfly",
+     "porque": "Feltcraft butterfly hearts"
+    },
+    {
+     "producto": "Natural slate rectangle chalkboard",
+     "porque": "Natural slate heart chalkboard"
+    },
+    {
+     "producto": "Set 12 retro white chalk sticks",
+     "porque": "Set 12 kids colour chalk sticks"
+    },
+    {
+     "producto": "Colour glass t-light holder hanging",
+     "porque": "Hanging jam jar t-light holder"
+    },
+    {
+     "producto": "Watering can pink bunny",
+     "porque": "Watering can blue elephant"
+    },
+    {
+     "producto": "Spotty bunting",
+     "porque": "Party bunting"
+    },
+    {
+     "producto": "Set of 3 heart cookie cutters",
+     "porque": "Gingerbread man cookie cutter"
+    }
+   ]
+  },
+  {
+   "id": 14045,
+   "pais": "United Kingdom",
+   "pedidos": 16,
+   "compra_mas": [
+    {
+     "producto": "Set/5 red retrospot lid glass bowls",
+     "veces": 9
+    },
+    {
+     "producto": "Ceramic cake stand + hanging cakes",
+     "veces": 9
+    },
+    {
+     "producto": "Retrospot childrens apron",
+     "veces": 3
+    },
+    {
+     "producto": "Pink fairy cake childrens apron",
+     "veces": 3
+    },
+    {
+     "producto": "Mini cake stand hanging strawbery",
+     "veces": 2
+    },
+    {
+     "producto": "Blue polkadot bowl",
+     "veces": 1
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Green polkadot bowl",
+     "porque": "Blue polkadot bowl"
+    },
+    {
+     "producto": "Green spotty plate",
+     "porque": "Pink spotty plate"
+    },
+    {
+     "producto": "Green spotty cup",
+     "porque": "Red spotty cup"
+    },
+    {
+     "producto": "Red 3 piece mini dots cutlery set",
+     "porque": "Red retrospot plate"
+    },
+    {
+     "producto": "Strawberry ceramic trinket box",
+     "porque": "Mini cake stand hanging strawbery"
+    },
+    {
+     "producto": "Pink 3 piece mini dots cutlery set",
+     "porque": "Pink spotty cup"
+    },
+    {
+     "producto": "Blue 3 piece mini dots cutlery set",
+     "porque": "Blue spotty cup"
+    },
+    {
+     "producto": "Childrens apron spaceboy design",
+     "porque": "Retrospot childrens apron"
+    },
+    {
+     "producto": "Red retrospot cake stand",
+     "porque": "Set/5 red retrospot lid glass bowls"
+    },
+    {
+     "producto": "Small dolly mix design orange bowl",
+     "porque": "Red retrospot bowl"
+    }
+   ]
+  },
+  {
+   "id": 14075,
+   "pais": "United Kingdom",
+   "pedidos": 5,
+   "compra_mas": [
+    {
+     "producto": "Assorted colour mini cases",
+     "veces": 3
+    },
+    {
+     "producto": "Skulls water transfer tattoos",
+     "veces": 3
+    },
+    {
+     "producto": "Camouflage led torch",
+     "veces": 3
+    },
+    {
+     "producto": "Blue harmonica in box",
+     "veces": 3
+    },
+    {
+     "producto": "Spaceboy gift wrap",
+     "veces": 3
+    },
+    {
+     "producto": "Red toadstool led night light",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Vintage snap cards",
+     "porque": "Vintage heads and tails card game"
+    },
+    {
+     "producto": "World war 2 gliders asstd designs",
+     "porque": "Red harmonica in box"
+    },
+    {
+     "producto": "Picture dominoes",
+     "porque": "Vintage heads and tails card game"
+    },
+    {
+     "producto": "Traditional modelling clay",
+     "porque": "Wooden school colouring set"
+    },
+    {
+     "producto": "Baking set 9 piece retrospot",
+     "porque": "Retrospot tea set ceramic 11 pc"
+    },
+    {
+     "producto": "Pack of 12 traditional crayons",
+     "porque": "Wooden school colouring set"
+    },
+    {
+     "producto": "Poppy's playhouse bathroom",
+     "porque": "Poppy's playhouse livingroom"
+    },
+    {
+     "producto": "4 traditional spinning tops",
+     "porque": "Traditional wooden catch cup game"
+    },
+    {
+     "producto": "Traditional knitting nancy",
+     "porque": "Traditional wooden catch cup game"
+    },
+    {
+     "producto": "Tea party birthday card",
+     "porque": "Spaceboy birthday card"
+    }
+   ]
+  },
+  {
+   "id": 14407,
+   "pais": "United Kingdom",
+   "pedidos": 5,
+   "compra_mas": [
+    {
+     "producto": "Vanilla incense in tin",
+     "veces": 2
+    },
+    {
+     "producto": "12 pencils tall tube posy",
+     "veces": 2
+    },
+    {
+     "producto": "Set of 3 cake tins pantry design",
+     "veces": 2
+    },
+    {
+     "producto": "Bread bin diner style pink",
+     "veces": 2
+    },
+    {
+     "producto": "Bread bin diner style mint",
+     "veces": 2
+    },
+    {
+     "producto": "Spotty bunting",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Pink cream felt craft trinket box",
+     "porque": "Feltcraft butterfly hearts"
+    },
+    {
+     "producto": "Jam making set with jars",
+     "porque": "Set of 3 cake tins pantry design"
+    },
+    {
+     "producto": "Pink blue felt craft trinket box",
+     "porque": "Feltcraft butterfly hearts"
+    },
+    {
+     "producto": "Recipe box pantry yellow design",
+     "porque": "Set of 3 cake tins pantry design"
+    },
+    {
+     "producto": "Ivory kitchen scales",
+     "porque": "Set of 3 cake tins pantry design"
+    },
+    {
+     "producto": "Jumbo bag vintage doily",
+     "porque": "Jumbo bag red retrospot"
+    },
+    {
+     "producto": "Jumbo shopper vintage red paisley",
+     "porque": "Jumbo bag pink vintage paisley"
+    },
+    {
+     "producto": "Ceramic cherry cake money bank",
+     "porque": "Ceramic strawberry cake money bank"
+    },
+    {
+     "producto": "Jumbo bag scandinavian paisley",
+     "porque": "Jumbo bag pink vintage paisley"
+    },
+    {
+     "producto": "Jumbo bag strawberry",
+     "porque": "Jumbo bag red retrospot"
+    }
+   ]
+  },
+  {
+   "id": 15122,
+   "pais": "United Kingdom",
+   "pedidos": 11,
+   "compra_mas": [
+    {
+     "producto": "Jumbo bag red retrospot",
+     "veces": 8
+    },
+    {
+     "producto": "Jumbo shopper vintage red paisley",
+     "veces": 5
+    },
+    {
+     "producto": "Jumbo bag strawberry",
+     "veces": 5
+    },
+    {
+     "producto": "Small glass heart trinket pot",
+     "veces": 4
+    },
+    {
+     "producto": "Feltcraft cushion owl",
+     "veces": 4
+    },
+    {
+     "producto": "Feltcraft cushion butterfly",
+     "veces": 4
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Doormat union flag",
+     "porque": "Doormat new england"
+    },
+    {
+     "producto": "Single heart zinc t-light holder",
+     "porque": "Hanging heart zinc t-light holder"
+    },
+    {
+     "producto": "Hanging jam jar t-light holder",
+     "porque": "Colour glass t-light holder hanging"
+    },
+    {
+     "producto": "Feltcraft 6 flower friends",
+     "porque": "Feltcraft doll emily"
+    },
+    {
+     "producto": "Regency milk jug pink",
+     "porque": "Regency sugar bowl green"
+    },
+    {
+     "producto": "Jam making set printed",
+     "porque": "Jam making set with jars"
+    },
+    {
+     "producto": "Jumbo bag pink polkadot",
+     "porque": "Jumbo bag red retrospot"
+    },
+    {
+     "producto": "Set of 3 regency cake tins",
+     "porque": "Regency teapot roses"
+    },
+    {
+     "producto": "Feltcraft butterfly hearts",
+     "porque": "Feltcraft cushion butterfly"
+    },
+    {
+     "producto": "Jumbo bag pink vintage paisley",
+     "porque": "Jumbo shopper vintage red paisley"
+    }
+   ]
+  },
+  {
+   "id": 15298,
+   "pais": "United Kingdom",
+   "pedidos": 23,
+   "compra_mas": [
+    {
+     "producto": "Set 10 lights night owl",
+     "veces": 12
+    },
+    {
+     "producto": "Small popcorn holder",
+     "veces": 9
+    },
+    {
+     "producto": "Set/5 red retrospot lid glass bowls",
+     "veces": 8
+    },
+    {
+     "producto": "Red toadstool led night light",
+     "veces": 8
+    },
+    {
+     "producto": "Chilli lights",
+     "veces": 8
+    },
+    {
+     "producto": "Vintage billboard drink me mug",
+     "veces": 7
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Fawn blue hot water bottle",
+     "porque": "Round snack boxes set of4 woodland"
+    },
+    {
+     "producto": "Jumbo bag pink polkadot",
+     "porque": "Jumbo bag red retrospot"
+    },
+    {
+     "producto": "Charlotte bag apples design",
+     "porque": "Charlotte bag vintage alphabet"
+    },
+    {
+     "producto": "Alarm clock bakelike orange",
+     "porque": "Alarm clock bakelike red"
+    },
+    {
+     "producto": "Hot water bottle babushka",
+     "porque": "Set 7 babushka nesting boxes"
+    },
+    {
+     "producto": "Airline bag vintage tokyo 78",
+     "porque": "Airline bag vintage jet set red"
+    },
+    {
+     "producto": "Jumbo bag scandinavian paisley",
+     "porque": "Jumbo bag pink vintage paisley"
+    },
+    {
+     "producto": "Fancy font birthday card,",
+     "porque": "Spaceboy birthday card"
+    },
+    {
+     "producto": "Paper chain kit vintage christmas",
+     "porque": "Paper chain kit 50's christmas"
+    },
+    {
+     "producto": "Red retrospot shopper bag",
+     "porque": "Strawberry shopper bag"
+    }
+   ]
+  },
+  {
+   "id": 15764,
+   "pais": "United Kingdom",
+   "pedidos": 8,
+   "compra_mas": [
+    {
+     "producto": "Jumbo bag woodland animals",
+     "veces": 3
+    },
+    {
+     "producto": "Red retrospot wrap",
+     "veces": 3
+    },
+    {
+     "producto": "Gin & tonic diet greeting card",
+     "veces": 3
+    },
+    {
+     "producto": "Blue harmonica in box",
+     "veces": 3
+    },
+    {
+     "producto": "Jumbo storage bag suki",
+     "veces": 3
+    },
+    {
+     "producto": "Spaceboy gift wrap",
+     "veces": 3
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Alarm clock bakelike ivory",
+     "porque": "Alarm clock bakelike red"
+    },
+    {
+     "producto": "Recipe box pantry yellow design",
+     "porque": "Recipe box retrospot"
+    },
+    {
+     "producto": "White hanging heart t-light holder",
+     "porque": "Red hanging heart t-light holder"
+    },
+    {
+     "producto": "Pack of 72 retrospot cake cases",
+     "porque": "60 teatime fairy cake cases"
+    },
+    {
+     "producto": "Lunch bag cars blue",
+     "porque": "Lunch bag suki design"
+    },
+    {
+     "producto": "Pack of 60 pink paisley cake cases",
+     "porque": "60 teatime fairy cake cases"
+    },
+    {
+     "producto": "Lunch bag pink polkadot",
+     "porque": "Lunch bag red retrospot"
+    },
+    {
+     "producto": "Red harmonica in box",
+     "porque": "Blue harmonica in box"
+    },
+    {
+     "producto": "Ivory kitchen scales",
+     "porque": "Red kitchen scales"
+    },
+    {
+     "producto": "Vintage snap cards",
+     "porque": "Vintage heads and tails card game"
+    }
+   ]
+  },
+  {
+   "id": 16036,
+   "pais": "United Kingdom",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Camouflage led torch",
+     "veces": 3
+    },
+    {
+     "producto": "Jumbo storage bag suki",
+     "veces": 3
+    },
+    {
+     "producto": "Grand chocolatecandle",
+     "veces": 3
+    },
+    {
+     "producto": "Edwardian parasol natural",
+     "veces": 2
+    },
+    {
+     "producto": "Love potion masala incense",
+     "veces": 2
+    },
+    {
+     "producto": "Fairy dreams incense",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Jumbo bag baroque black white",
+     "porque": "Jumbo bag pink vintage paisley"
+    },
+    {
+     "producto": "Jumbo bag red retrospot",
+     "porque": "Jumbo bag pink polkadot"
+    },
+    {
+     "producto": "Edwardian parasol black",
+     "porque": "Edwardian parasol red"
+    },
+    {
+     "producto": "Jumbo bag strawberry",
+     "porque": "Jumbo bag pink polkadot"
+    },
+    {
+     "producto": "Hand warmer union jack",
+     "porque": "Hand warmer owl design"
+    },
+    {
+     "producto": "Jumbo bag spaceboy design",
+     "porque": "Jumbo storage bag suki"
+    },
+    {
+     "producto": "Jumbo bag owls",
+     "porque": "Jumbo storage bag suki"
+    },
+    {
+     "producto": "Jumbo bag woodland animals",
+     "porque": "Jumbo bag pink polkadot"
+    },
+    {
+     "producto": "Wood s/3 cabinet ant white finish",
+     "porque": "Wood 2 drawer cabinet white finish"
+    },
+    {
+     "producto": "Jumbo bag toys",
+     "porque": "Jumbo storage bag suki"
+    }
+   ]
+  },
+  {
+   "id": 16357,
+   "pais": "United Kingdom",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Love building block word",
+     "veces": 2
+    },
+    {
+     "producto": "Red retrospot picnic bag",
+     "veces": 2
+    },
+    {
+     "producto": "Green regency teacup and saucer",
+     "veces": 2
+    },
+    {
+     "producto": "Party bunting",
+     "veces": 2
+    },
+    {
+     "producto": "Strawberry ceramic trinket box",
+     "veces": 1
+    },
+    {
+     "producto": "Green spotty plate",
+     "veces": 1
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Roses regency teacup and saucer",
+     "porque": "Green regency teacup and saucer"
+    },
+    {
+     "producto": "Pink regency teacup and saucer",
+     "porque": "Green regency teacup and saucer"
+    },
+    {
+     "producto": "Home building block word",
+     "porque": "Love building block word"
+    },
+    {
+     "producto": "Assorted colour bird ornament",
+     "porque": "Regency cakestand 3 tier"
+    },
+    {
+     "producto": "Victorian glass hanging t-light",
+     "porque": "Embossed glass tealight holder"
+    },
+    {
+     "producto": "Spotty bunting",
+     "porque": "Party bunting"
+    },
+    {
+     "producto": "Baking set 9 piece retrospot",
+     "porque": "Retrospot tea set ceramic 11 pc"
+    },
+    {
+     "producto": "Hand warmer owl design",
+     "porque": "Hand warmer bird design"
+    },
+    {
+     "producto": "Regency tea plate roses",
+     "porque": "Regency tea plate green"
+    },
+    {
+     "producto": "Regency teapot roses",
+     "porque": "Regency tea plate green"
+    }
+   ]
+  },
+  {
+   "id": 17155,
+   "pais": "United Kingdom",
+   "pedidos": 7,
+   "compra_mas": [
+    {
+     "producto": "Party metal sign",
+     "veces": 5
+    },
+    {
+     "producto": "Pack of 72 retrospot cake cases",
+     "veces": 5
+    },
+    {
+     "producto": "60 teatime fairy cake cases",
+     "veces": 4
+    },
+    {
+     "producto": "Pack of 60 dinosaur cake cases",
+     "veces": 3
+    },
+    {
+     "producto": "Pack of 60 pink paisley cake cases",
+     "veces": 3
+    },
+    {
+     "producto": "Ribbon reel stripes design",
+     "veces": 3
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "72 sweetheart fairy cake cases",
+     "porque": "60 teatime fairy cake cases"
+    },
+    {
+     "producto": "Pack of 60 mushroom cake cases",
+     "porque": "Pack of 60 spaceboy cake cases"
+    },
+    {
+     "producto": "Hand warmer owl design",
+     "porque": "Hand warmer scotty dog design"
+    },
+    {
+     "producto": "60 cake cases dolly girl design",
+     "porque": "Pack of 60 spaceboy cake cases"
+    },
+    {
+     "producto": "Hand warmer bird design",
+     "porque": "Hand warmer scotty dog design"
+    },
+    {
+     "producto": "Childs garden fork blue",
+     "porque": "Childs garden trowel blue"
+    },
+    {
+     "producto": "60 cake cases vintage christmas",
+     "porque": "Pack of 72 retrospot cake cases"
+    },
+    {
+     "producto": "Childs garden fork pink",
+     "porque": "Childs garden trowel pink"
+    },
+    {
+     "producto": "Childrens apron spaceboy design",
+     "porque": "Retrospot childrens apron"
+    },
+    {
+     "producto": "Pink fairy cake childrens apron",
+     "porque": "Retrospot childrens apron"
+    }
+   ]
+  },
+  {
+   "id": 17165,
+   "pais": "United Kingdom",
+   "pedidos": 6,
+   "compra_mas": [
+    {
+     "producto": "Strawberry ceramic trinket box",
+     "veces": 4
+    },
+    {
+     "producto": "Sweetheart ceramic trinket box",
+     "veces": 3
+    },
+    {
+     "producto": "Doormat spotty home sweet home",
+     "veces": 3
+    },
+    {
+     "producto": "Ceramic strawberry design mug",
+     "veces": 3
+    },
+    {
+     "producto": "Place setting white heart",
+     "veces": 3
+    },
+    {
+     "producto": "Doormat fairy cake",
+     "veces": 3
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Doormat red retrospot",
+     "porque": "Doormat english rose"
+    },
+    {
+     "producto": "Doormat fancy font home sweet home",
+     "porque": "Doormat spotty home sweet home"
+    },
+    {
+     "producto": "Ceramic strawberry cake money bank",
+     "porque": "Strawberry ceramic trinket box"
+    },
+    {
+     "producto": "Red hanging heart t-light holder",
+     "porque": "White hanging heart t-light holder"
+    },
+    {
+     "producto": "Doormat welcome to our home",
+     "porque": "Doormat new england"
+    },
+    {
+     "producto": "Ceramic heart fairy cake money bank",
+     "porque": "Sweetheart ceramic trinket box"
+    },
+    {
+     "producto": "Ceramic cherry cake money bank",
+     "porque": "Sweetheart ceramic trinket box"
+    },
+    {
+     "producto": "Doormat home sweet home blue",
+     "porque": "Doormat new england"
+    },
+    {
+     "producto": "Edwardian parasol red",
+     "porque": "Edwardian parasol black"
+    },
+    {
+     "producto": "Doormat black flock",
+     "porque": "Doormat english rose"
+    }
+   ]
+  },
+  {
+   "id": 17230,
+   "pais": "United Kingdom",
+   "pedidos": 18,
+   "compra_mas": [
+    {
+     "producto": "White hanging heart t-light holder",
+     "veces": 9
+    },
+    {
+     "producto": "Please one person metal sign",
+     "veces": 4
+    },
+    {
+     "producto": "Retrospot heart hot water bottle",
+     "veces": 4
+    },
+    {
+     "producto": "Love building block word",
+     "veces": 4
+    },
+    {
+     "producto": "Scottie dog hot water bottle",
+     "veces": 4
+    },
+    {
+     "producto": "Hot water bottle tea and sympathy",
+     "veces": 4
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Doormat hearts",
+     "porque": "Doormat new england"
+    },
+    {
+     "producto": "Wooden frame antique white",
+     "porque": "Wood 2 drawer cabinet white finish"
+    },
+    {
+     "producto": "Metal sign take it or leave it",
+     "porque": "Cook with wine metal sign"
+    },
+    {
+     "producto": "Heart of wicker large",
+     "porque": "Heart of wicker small"
+    },
+    {
+     "producto": "Wooden picture frame white finish",
+     "porque": "Wood 2 drawer cabinet white finish"
+    },
+    {
+     "producto": "Red hanging heart t-light holder",
+     "porque": "White hanging heart t-light holder"
+    },
+    {
+     "producto": "Bath building block word",
+     "porque": "Home building block word"
+    },
+    {
+     "producto": "Red woolly hottie white heart",
+     "porque": "Retrospot heart hot water bottle"
+    },
+    {
+     "producto": "Doormat keep calm and come in",
+     "porque": "Doormat home sweet home blue"
+    },
+    {
+     "producto": "Doormat fairy cake",
+     "porque": "Doormat spotty home sweet home"
+    }
+   ]
+  },
+  {
+   "id": 17481,
+   "pais": "United Kingdom",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Paper chain kit 50's christmas",
+     "veces": 3
+    },
+    {
+     "producto": "Retrospot tea set ceramic 11 pc",
+     "veces": 3
+    },
+    {
+     "producto": "Jazz hearts purse notebook",
+     "veces": 2
+    },
+    {
+     "producto": "Red retrospot small milk jug",
+     "veces": 2
+    },
+    {
+     "producto": "Memo board retrospot design",
+     "veces": 2
+    },
+    {
+     "producto": "Red kitchen scales",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "60 cake cases vintage christmas",
+     "porque": "Set of 20 vintage christmas napkins"
+    },
+    {
+     "producto": "Baking set spaceboy design",
+     "porque": "Baking set 9 piece retrospot"
+    },
+    {
+     "producto": "Set/5 red retrospot lid glass bowls",
+     "porque": "Set/20 red retrospot paper napkins"
+    },
+    {
+     "producto": "Paper chain kit retrospot",
+     "porque": "Paper chain kit 50's christmas"
+    },
+    {
+     "producto": "Set of 6 ribbons vintage christmas",
+     "porque": "Paper chain kit vintage christmas"
+    },
+    {
+     "producto": "Vintage snap cards",
+     "porque": "Vintage heads and tails card game"
+    },
+    {
+     "producto": "Wooden tree christmas scandinavian",
+     "porque": "Wooden star christmas scandinavian"
+    },
+    {
+     "producto": "Vintage christmas bunting",
+     "porque": "Vintage christmas stocking"
+    },
+    {
+     "producto": "White hanging heart t-light holder",
+     "porque": "Red hanging heart t-light holder"
+    },
+    {
+     "producto": "Jumbo bag 50's christmas",
+     "porque": "Paper chain kit 50's christmas"
+    }
+   ]
+  },
+  {
+   "id": 17608,
+   "pais": "United Kingdom",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Blue paisley pocket book",
+     "veces": 2
+    },
+    {
+     "producto": "Blue birdhouse decoration",
+     "veces": 2
+    },
+    {
+     "producto": "Green birdhouse decoration",
+     "veces": 2
+    },
+    {
+     "producto": "Bag 250g swirly marbles",
+     "veces": 2
+    },
+    {
+     "producto": "Key fob , shed",
+     "veces": 2
+    },
+    {
+     "producto": "Christmas pudding trinket pot",
+     "veces": 2
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Colour glass t-light holder hanging",
+     "porque": "Hanging jam jar t-light holder"
+    },
+    {
+     "producto": "Hanging heart jar t-light holder",
+     "porque": "Single heart zinc t-light holder"
+    },
+    {
+     "producto": "Victorian glass hanging t-light",
+     "porque": "Hanging heart zinc t-light holder"
+    },
+    {
+     "producto": "Antique silver tea glass etched",
+     "porque": "Multi colour silver t-light holder"
+    },
+    {
+     "producto": "Heart of wicker large",
+     "porque": "Heart of wicker small"
+    },
+    {
+     "producto": "Jumbo bag strawberry",
+     "porque": "Jumbo bag red retrospot"
+    },
+    {
+     "producto": "Key fob , front door",
+     "porque": "Key fob , back door"
+    },
+    {
+     "producto": "Jumbo bag baroque black white",
+     "porque": "Jumbo bag red retrospot"
+    },
+    {
+     "producto": "Jumbo bag vintage leaf",
+     "porque": "Jumbo bag alphabet"
+    },
+    {
+     "producto": "Natural slate rectangle chalkboard",
+     "porque": "Natural slate heart chalkboard"
+    }
+   ]
+  },
+  {
+   "id": 17700,
+   "pais": "United Kingdom",
+   "pedidos": 14,
+   "compra_mas": [
+    {
+     "producto": "White hanging heart t-light holder",
+     "veces": 11
+    },
+    {
+     "producto": "Assorted colour bird ornament",
+     "veces": 9
+    },
+    {
+     "producto": "Green rose washbag",
+     "veces": 6
+    },
+    {
+     "producto": "Paper chain kit retrospot",
+     "veces": 4
+    },
+    {
+     "producto": "Regency cakestand 3 tier",
+     "veces": 4
+    },
+    {
+     "producto": "Make your own monsoon card kit",
+     "veces": 4
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Ceramic strawberry cake money bank",
+     "porque": "Ceramic cherry cake money bank"
+    },
+    {
+     "producto": "Love building block word",
+     "porque": "Home building block word"
+    },
+    {
+     "producto": "Ceramic heart fairy cake money bank",
+     "porque": "Ceramic cherry cake money bank"
+    },
+    {
+     "producto": "Colour glass t-light holder hanging",
+     "porque": "Victorian glass hanging t-light"
+    },
+    {
+     "producto": "60 cake cases vintage christmas",
+     "porque": "Set of 20 vintage christmas napkins"
+    },
+    {
+     "producto": "Pottering in the shed metal sign",
+     "porque": "I'm on holiday metal sign"
+    },
+    {
+     "producto": "6 ribbons empire",
+     "porque": "6 ribbons shimmering pinks"
+    },
+    {
+     "producto": "Red hanging heart t-light holder",
+     "porque": "White hanging heart t-light holder"
+    },
+    {
+     "producto": "6 ribbons elegant christmas",
+     "porque": "Traditional christmas ribbons"
+    },
+    {
+     "producto": "Wooden picture frame white finish",
+     "porque": "Wood 2 drawer cabinet white finish"
+    }
+   ]
+  },
+  {
+   "id": 17856,
+   "pais": "United Kingdom",
+   "pedidos": 4,
+   "compra_mas": [
+    {
+     "producto": "Antique tall swirlglass trinket pot",
+     "veces": 3
+    },
+    {
+     "producto": "Glass chalice green large",
+     "veces": 2
+    },
+    {
+     "producto": "Small glass sundae dish clear",
+     "veces": 1
+    },
+    {
+     "producto": "Two door curio cabinet",
+     "veces": 1
+    },
+    {
+     "producto": "Rocking horse red christmas",
+     "veces": 1
+    },
+    {
+     "producto": "Set 3 paper vintage chick paper egg",
+     "veces": 1
+    }
+   ],
+   "recomendados": [
+    {
+     "producto": "Antique silver tea glass etched",
+     "porque": "Antique silver tea glass engraved"
+    },
+    {
+     "producto": "Victorian glass hanging t-light",
+     "porque": "Antique silver tea glass engraved"
+    },
+    {
+     "producto": "Silver hanging t-light holder",
+     "porque": "Antique silver tea glass engraved"
+    },
+    {
+     "producto": "Assorted colour bird ornament",
+     "porque": "Small glass sundae dish clear"
+    },
+    {
+     "producto": "Wooden star christmas scandinavian",
+     "porque": "Rocking horse red christmas"
+    },
+    {
+     "producto": "Wooden heart christmas scandinavian",
+     "porque": "Rocking horse red christmas"
+    },
+    {
+     "producto": "Antique glass dressing table pot",
+     "porque": "Antique tall swirlglass trinket pot"
+    },
+    {
+     "producto": "Heart wooden christmas decoration",
+     "porque": "Rocking horse red christmas"
+    },
+    {
+     "producto": "Small glass heart trinket pot",
+     "porque": "Antique tall swirlglass trinket pot"
+    },
+    {
+     "producto": "T-light glass fluted antique",
+     "porque": "Antique silver tea glass engraved"
+    }
+   ]
+  }
+ ]
+}

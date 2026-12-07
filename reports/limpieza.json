@@ -1,0 +1,32 @@
+[
+  {
+    "regla": "Datos crudos",
+    "filas_quitadas": 0,
+    "filas_restantes": 1067371
+  },
+  {
+    "regla": "Sin código de cliente",
+    "filas_quitadas": 243007,
+    "filas_restantes": 824364
+  },
+  {
+    "regla": "Facturas anuladas (empiezan con C)",
+    "filas_quitadas": 18744,
+    "filas_restantes": 805620
+  },
+  {
+    "regla": "Cantidad o precio no positivos",
+    "filas_quitadas": 71,
+    "filas_restantes": 805549
+  },
+  {
+    "regla": "Códigos que no son productos (envío, comisiones, ajustes)",
+    "filas_quitadas": 2917,
+    "filas_restantes": 802632
+  },
+  {
+    "regla": "Filas duplicadas exactas",
+    "filas_quitadas": 26055,
+    "filas_restantes": 776577
+  }
+]

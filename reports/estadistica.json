@@ -1,0 +1,140 @@
+{
+  "iqr": {
+    "q1": 158.63,
+    "mediana": 302.55,
+    "q3": 473.88,
+    "iqr": 315.25,
+    "limite_superior": 946.75,
+    "pedidos": 36594,
+    "atipicos": 2861,
+    "pct_atipicos": 7.8,
+    "pct_ventas_atipicos": 39.5,
+    "unidades_mediana_normal": 140.0,
+    "unidades_mediana_atipico": 794.0
+  },
+  "anova": {
+    "variable": "log10(valor del pedido)",
+    "f": 188.55,
+    "p": 2.918764128825779e-160,
+    "levene_p": 6.165381976121814e-24,
+    "welch_f": 149.05,
+    "welch_p": 4.8519246680767873e-107,
+    "kruskal_h": 740.5,
+    "kruskal_p": 5.927909035610501e-159,
+    "eta2": 0.0202,
+    "grupos": [
+      {
+        "mercado": "EIRE",
+        "pedidos": 528,
+        "mediana": 705.31,
+        "media": 1111.03
+      },
+      {
+        "mercado": "Otros",
+        "pedidos": 1362,
+        "mediana": 423.3,
+        "media": 1101.68
+      },
+      {
+        "mercado": "France",
+        "pedidos": 590,
+        "mediana": 362.72,
+        "media": 524.41
+      },
+      {
+        "mercado": "Germany",
+        "pedidos": 753,
+        "mediana": 360.3,
+        "media": 509.02
+      },
+      {
+        "mercado": "United Kingdom",
+        "pedidos": 33361,
+        "mediana": 299.45,
+        "media": 428.31
+      }
+    ],
+    "tukey": [
+      {
+        "a": "EIRE",
+        "b": "France",
+        "dif_log": -0.221,
+        "razon": 0.6,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "EIRE",
+        "b": "Germany",
+        "dif_log": -0.238,
+        "razon": 0.58,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "EIRE",
+        "b": "Otros",
+        "dif_log": -0.096,
+        "razon": 0.8,
+        "p_ajustado": 0.0005,
+        "significativo": true
+      },
+      {
+        "a": "EIRE",
+        "b": "United Kingdom",
+        "dif_log": -0.35,
+        "razon": 0.45,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "France",
+        "b": "Germany",
+        "dif_log": -0.017,
+        "razon": 0.96,
+        "p_ajustado": 0.9584,
+        "significativo": false
+      },
+      {
+        "a": "France",
+        "b": "Otros",
+        "dif_log": 0.125,
+        "razon": 1.33,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "France",
+        "b": "United Kingdom",
+        "dif_log": -0.129,
+        "razon": 0.74,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "Germany",
+        "b": "Otros",
+        "dif_log": 0.142,
+        "razon": 1.39,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "Germany",
+        "b": "United Kingdom",
+        "dif_log": -0.112,
+        "razon": 0.77,
+        "p_ajustado": 0.0,
+        "significativo": true
+      },
+      {
+        "a": "Otros",
+        "b": "United Kingdom",
+        "dif_log": -0.254,
+        "razon": 0.56,
+        "p_ajustado": 0.0,
+        "significativo": true
+      }
+    ]
+  }
+}
