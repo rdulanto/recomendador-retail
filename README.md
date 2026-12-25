@@ -16,7 +16,7 @@ On purchases from 1 September to 9 December 2011, which no model saw during trai
 | Item-item collaborative filtering | 41.0% | 7.3% | 0.084 | 36% |
 | Matrix factorization (ALS) | **44.7%** | **7.6%** | **0.089** | 20% |
 
-ALS gets 45 out of 100 customers to buy at least one of its 10 suggestions, against 30 for recommending best sellers. Item-item filtering comes close and spreads recommendations across far more of the catalog, which matters if the business wants to move long-tail stock.
+In the test, at least one of the 10 suggestions from ALS was right for 45 out of 100 customers, against 30 for recommending best sellers. Item-item filtering comes close and spreads recommendations across far more of the catalog, which matters if the business wants to move long-tail stock.
 
 **How each metric is defined**
 
